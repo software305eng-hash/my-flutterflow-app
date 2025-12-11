@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "713438069380",
+    "project_id": "software-tsipgu",
+    "storage_bucket": "software-tsipgu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713438069380:android:c9efee217c9df9c3bab8d1",
+        "android_client_info": {
+          "package_name": "io.builderking.foodcort"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9_XapRi8a_vGuaXDRXUReM1QjdfQZTJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
